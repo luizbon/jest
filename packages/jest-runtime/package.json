@@ -20,7 +20,7 @@
     "jest-resolve": "^19.0.2",
     "jest-util": "^19.0.2",
     "json-stable-stringify": "^1.0.1",
-    "micromatch": "^2.3.11",
+    "micromatch": "^4.0.8",
     "strip-bom": "3.0.0",
     "yargs": "^6.3.0"
   },

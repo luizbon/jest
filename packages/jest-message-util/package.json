@@ -9,6 +9,6 @@
   "main": "build/index.js",
   "dependencies": {
     "chalk": "^1.1.1",
-    "micromatch": "^2.3.11"
+    "micromatch": "^4.0.8"
   }
 }
